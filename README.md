@@ -1,36 +1,36 @@
-# Chicago Taxi Fare Linear Regression
+# 芝加哥出租车车费预测：Keras 线性回归基线
 
-Keras linear regression baseline for Chicago taxi fare prediction with RMSE and MAPE-oriented evaluation.
+基于芝加哥出租车行程数据构建 Keras 线性回归模型，用 RMSE、MAPE 等指标评估车费预测效果。
 
-## Project Snapshot
+## 项目概览
 
-- Original repository: `ML`
-- Original file: `liner_model.py`
-- Suggested GitHub repository: `chicago-taxi-fare-linear-regression`
-- Suggested topics: `machine-learning`, `linear-regression`, `keras`, `taxi-fare`
+- 原始仓库：`ML`
+- 原始文件：`liner_model.py`
+- 建议新仓库名：`chicago-taxi-fare-linear-regression`
+- 项目定位：独立机器学习/深度学习 portfolio 项目
 
-## Why This Project Is Worth Showing
+## 项目亮点
 
-- The script builds a compact regression baseline using trip miles and trip seconds.
-- It evaluates regression quality with RMSE and percentage-error style reporting.
-- The project is easy to explain as a first-principles fare prediction baseline.
+- 脚本使用行程距离和行程时长构建简洁的线性回归基线，解释性强。
+- 评估思路包含 RMSE 和百分比误差，适合展示回归任务的基本验证方式。
+- 项目适合作为从特征相关性到回归建模的入门样例。
 
-## Current Audit
+## 当前审核结论
 
-当前脚本结构完整，但仓库没有保存最终数值输出；文件名 `liner_model.py` 建议后续改为 `linear_model.py`。
+当前脚本结构完整，但仓库没有保存最终数值输出；文件名 `liner_model.py` 建议后续修正为 `linear_model.py`。
 
-## How To Run
+## 如何运行
 
-1. Open the notebook or Python script in Jupyter, Kaggle, Colab, or a local Python environment.
-2. Place the dataset at the path documented in the code, or update the dataset path in the first data-loading cell.
-3. Run all cells from top to bottom and compare the reproduced metrics with the values summarized above.
+1. 在 Jupyter、Kaggle、Colab 或本地 Python 环境中打开 notebook / Python 脚本。
+2. 按代码中的数据读取路径准备数据，或把路径修改为自己的数据位置。
+3. 从上到下运行全部代码，并将复现实验指标与 README 中记录的结果进行对照。
 
-## Suggested Next Steps
+## 后续优化建议
 
-- Capture final RMSE, R2, and MAPE in README after rerun.
-- Add categorical encodings for company and payment type.
-- Move the local CSV path into a documented configuration variable.
+- 重新运行并在 README 中记录 RMSE、R2、MAPE。
+- 增加 company、payment type 等类别特征编码，提高模型表达能力。
+- 把本地 CSV 路径改成可配置参数，并补充数据下载说明。
 
-## Notes
+## 说明
 
-This repository is republished as a standalone portfolio project from the original combined `ML` repository. The model code is preserved as uploaded; the README and repository description are added to make the project easier to understand on GitHub.
+本仓库由原来的 `ML` 混合仓库拆分而来。代码主体保持原样，新增中文 README 和仓库简介，方便每个项目作为独立作品展示。
