@@ -1,0 +1,1 @@
+Keras linear regression baseline for Chicago taxi fare prediction with RMSE and MAPE-oriented evaluation.
